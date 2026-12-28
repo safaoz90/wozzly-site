@@ -3,190 +3,247 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Wozzly</title>
-<meta name="description" content="Wozzly makes calm, cheerful little games for iPhone and iPad: Aha! Brain Puzzles, Cozy Puzzles, Ant Farm and Last Warning: Tower Defense.">
-<meta property="og:title" content="Wozzly">
-<meta property="og:description" content="Calm, cheerful little games for iPhone and iPad.">
-<meta property="og:image" content="https://wozzly.com/img/og-cover.jpg">
-<meta name="theme-color" content="#15132b">
+<title>Wozzly: Last Warning: Tower Defense and other cheerful games</title>
+<meta name="description" content="Wozzly makes games for iPhone and iPad: Last Warning: Tower Defense, Ant Farm: Sort Puzzle, Cozy Puzzles and Aha! Brain Puzzles. Free to play, no forced ads.">
+<link rel="canonical" href="https://wozzly.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wozzly.com/">
+<meta property="og:title" content="Wozzly, the home of Last Warning: Tower Defense">
+<meta property="og:description" content="An alien raises a white flag. Do you fire? Play a level in your browser, and meet our other games for iPhone and iPad.">
+<meta property="og:image" content="https://wozzly.com/img/og-last-warning.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6823263630">
+<meta name="theme-color" content="#060922">
 <link rel="icon" href="img/mochi-64.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/lilita-one.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
-<body>
-<header class="top"><div class="wrap">
-  <a class="brand" href="#top"><img src="img/mochi.png" alt="Mochi, the Wozzly mascot"><span><b>Wozzly</b><small>Calm &amp; cheerful games</small></span></a>
-  <nav class="menu" aria-label="Sections">
-    <a href="#games" class="on">Games</a><a href="#videos">Videos</a><a href="#featured">Featured</a><a href="#why">Why Wozzly</a><a href="#press">Press</a><a href="#contact">Contact</a>
+<body id="top">
+<header class="top"><div class="bar">
+  <a class="brand" href="#top"><img src="img/mochi.png" alt=""><span>Wozzly</span></a>
+  <nav class="menu" aria-label="Games and help">
+    <a href="#messenger" aria-label="Last Warning"><img src="img/messenger-icon.png" alt=""><span>Last Warning</span></a>
+    <a href="#antfarm" aria-label="Ant Farm"><img src="img/antfarm-icon.png" alt=""><span>Ant Farm</span></a>
+    <a href="#cozy" aria-label="Cozy Puzzles"><img src="img/cozy-icon.png" alt=""><span>Cozy</span></a>
+    <a href="#aha" aria-label="Aha! Brain Puzzles"><img src="img/aha-icon.svg" alt=""><span>Aha!</span></a>
+    <a class="help" href="#contact"><span>Help</span></a>
   </nav>
 </div></header>
 
-<main class="wrap" id="top">
-  <section class="hero">
+<main id="games">
+<section class="space" id="messenger">
+  <div class="wrap hero">
     <div>
-      <p class="kicker">Games for little breaks</p>
-      <h1>Little games that make your day <span>a bit brighter.</span></h1>
-      <p class="lead">Puzzles with a twist, jigsaws of the world’s loveliest places, busy little ants and a tower defense story you won’t see coming.
-        Easy to pick up, kind to your time, and made with a lot of care.</p>
-      <div class="ctas"><a class="btn" href="#games">See our games</a><a class="btn ghost" href="#contact">Get help</a></div>
+      <h1 class="logo"><span>Last</span><span>Warning</span><span class="td">Tower Defense</span></h1>
+      <p class="ask">An alien raises a white flag. Do you fire?</p>
+      <p class="lead">Cute aliens are racing toward Earth, and your orders are clear: nothing reaches the base. But one of them is trying to tell you something.</p>
+      <div class="go"><a class="store" href="https://apps.apple.com/app/id6823263630" aria-label="Last Warning: Tower Defense on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.03 2.28-1.27 3.13-2.53.99-1.45 1.39-2.85 1.42-2.92-.03-.01-2.72-1.04-2.72-4.13zM13.79 4.97c.72-.87 1.2-2.07 1.07-3.27-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.46z"/></svg><span><small>Free on the</small>App Store</span></a><button class="play" data-demo>Play a level here</button></div>
+      <p class="facts">For iPhone and iPad. 190 levels in 6 chapters. No forced ads.</p>
     </div>
-    <div class="icons">
-      <a href="#aha" aria-label="Aha! Brain Puzzles"><img src="img/aha-icon.svg" alt=""></a>
-      <a href="#cozy" aria-label="Cozy Puzzles"><img src="img/cozy-icon.png" alt=""></a>
-      <a href="#antfarm" aria-label="Ant Farm"><img src="img/antfarm-icon.png" alt=""></a>
-      <a href="#messenger" aria-label="Last Warning: Tower Defense"><img src="img/messenger-icon.png" alt=""></a>
+    <div class="stage" id="stage">
+      <div class="island"><img src="img/lw-island.webp" width="900" height="936" alt="A twin-barrelled turret on a small floating island, the logo of Last Warning" fetchpriority="high"></div>
+      <button class="alien a4" data-c="#ff5fa2" aria-label="Fire at the pink flying alien"><img src="img/lw-swarm.webp" alt=""></button>
+      <button class="alien a1" data-c="#a57bf5" aria-label="Fire at the purple alien with the crown"><img src="img/lw-boss.webp" alt=""></button>
+      <button class="alien a2" data-c="#ff9a3c" aria-label="Fire at the orange alien"><img src="img/lw-runner.webp" alt=""></button>
+      <button class="alien a3" data-c="#5aa5ff" aria-label="Fire at the blue alien with the helmet"><img src="img/lw-armored.webp" alt=""></button>
+      <button class="alien flag" aria-label="The green alien with the white flag"><img src="img/lw-regular.webp" alt=""><svg viewBox="0 0 60 80" aria-hidden="true"><path d="M8 4v74" stroke="#7a5230" stroke-width="5" stroke-linecap="round"/><path d="M10 6c14-7 26 7 44 0v26c-18 7-30-7-44 0z" fill="#fff" stroke="#c9d3ee" stroke-width="1.5"/></svg></button>
+      <span class="bubble" id="bubble">Please… listen…</span>
+      <p class="hint" id="hint" aria-live="polite">Go on, tap the aliens.</p>
     </div>
-  </section>
+  </div>
 
-  <section id="games">
-    <p class="kicker">Games</p>
-    <h2>Our games</h2>
-    <div class="grid">
-      <article class="game" id="antfarm" style="--c: #7fd36a">
-        <header><img src="img/antfarm-icon.png" alt=""><div><h3>Ant Farm: Sort Puzzle</h3><p class="tag">Cute ants, fruity sort puzzles</p></div></header>
-        <p>Tap a pile of fruit and a little ant carries it home through the tunnels. Fill a chamber with three of a kind and it pops with sparkles. Plan your taps: the shelf has five spots!</p>
-        <div class="chips"><span class="chip">Sort puzzle</span><span class="chip">No timer</span><span class="chip">Short levels</span></div>
-        <div class="links"><a class="store" href="https://apps.apple.com/app/id6821574414"><svg viewBox="0 0 24 24"><path d="M16.37 12.6c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.03 2.28-1.27 3.13-2.53.99-1.45 1.39-2.85 1.42-2.92-.03-.01-2.72-1.04-2.72-4.13zM13.79 4.97c.72-.87 1.2-2.07 1.07-3.27-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.46z"/></svg>App Store</a><a href="antfarm.html">Help</a><a href="antfarm-privacy.html">Privacy</a><a href="antfarm-terms.html">Terms</a></div>
-      </article>
-      <article class="game" id="messenger" style="--c: var(--sky)">
-        <header><img src="img/messenger-icon.png" alt=""><div><h3>Last Warning: Tower Defense</h3><p class="tag">Cute aliens, a story you won’t see coming</p></div></header>
-        <p>Cute aliens are racing toward Earth, and your orders are clear: nothing reaches the base. But one of them is trying to tell you something before it falls… Four chapters of towers, twists and comics.</p>
-        <div class="chips"><span class="chip">Tower defense</span><span class="chip">120 levels</span><span class="chip">Story</span></div>
-        <div class="links"><a class="store" href="https://apps.apple.com/app/id6823263630"><svg viewBox="0 0 24 24"><path d="M16.37 12.6c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.03 2.28-1.27 3.13-2.53.99-1.45 1.39-2.85 1.42-2.92-.03-.01-2.72-1.04-2.72-4.13zM13.79 4.97c.72-.87 1.2-2.07 1.07-3.27-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.46z"/></svg>App Store</a><a href="messenger.html">Help</a><a href="messenger-privacy.html">Privacy</a><a href="messenger-terms.html">Terms</a></div>
-      </article>
-      <article class="game" id="cozy" style="--c: var(--mint)">
-        <header><img src="img/cozy-icon.png" alt=""><div><h3>Cozy Puzzles - 4 Seasons</h3><p class="tag">Jigsaws of the world’s loveliest places</p></div></header>
-        <p>Real photos of Christmas markets, Paris in spring, Santorini summers and Kyoto in the fall. Slip a piece into place, hear the soft click, take your time.</p>
-        <div class="chips"><span class="chip">Jigsaw</span><span class="chip">36 to 225 pieces</span><span class="chip">A free puzzle every day</span></div>
-        <div class="links">
-          <a class="store" href="https://apps.apple.com/app/id6820407805"><svg viewBox="0 0 24 24"><path d="M16.37 12.6c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.03 2.28-1.27 3.13-2.53.99-1.45 1.39-2.85 1.42-2.92-.03-.01-2.72-1.04-2.72-4.13zM13.79 4.97c.72-.87 1.2-2.07 1.07-3.27-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.46z"/></svg>App Store</a>
-          <a href="cozy.html">Help</a><a href="cozy-privacy.html">Privacy</a><a href="cozy-terms.html">Terms</a>
-        </div>
-      </article>
-      <article class="game" id="aha" style="--c: var(--sun)">
-        <header><img src="img/aha-icon.svg" alt=""><div><h3>Aha! Brain Puzzles</h3><p class="tag">Little puzzles with a clever twist</p></div></header>
-        <p>Calm trick puzzles that make you smile when you get them. Find grandma’s glasses, spot the odd cup out, and look at every puzzle a little differently.</p>
-        <div class="chips"><span class="chip">Puzzle</span><span class="chip">No timer</span><span class="chip">iPhone &amp; iPad</span></div>
-        <div class="links">
-          <a class="store" href="https://apps.apple.com/app/id6819853771"><svg viewBox="0 0 24 24"><path d="M16.37 12.6c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.03 2.28-1.27 3.13-2.53.99-1.45 1.39-2.85 1.42-2.92-.03-.01-2.72-1.04-2.72-4.13zM13.79 4.97c.72-.87 1.2-2.07 1.07-3.27-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.46z"/></svg>App Store</a>
-          <a href="aha.html">Help</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
-        </div>
-      </article>
-    </div>
-  </section>
+  <div class="part"><div class="wrap">
+    <h2>A new world in every chapter</h2>
+    <p>Each one brings its own towers and its own trouble. On many levels the land grows in the middle of the battle, and you choose where.</p>
+    <ul class="worlds">
+      <li><img src="img/lw-world-meadow.webp" width="600" height="800" loading="lazy" alt="Last Warning: a swarm of tiny aliens running down the road"><b>Meadows</b></li>
+      <li><img src="img/lw-world-beach.webp" width="600" height="800" loading="lazy" alt="Last Warning: towers on wooden piers by the sea"><b>Beach</b></li>
+      <li><img src="img/lw-world-snow.webp" width="600" height="800" loading="lazy" alt="Last Warning: a snowy valley with two roads"><b>Mountains</b></li>
+      <li><img src="img/lw-world-ruins.webp" width="600" height="800" loading="lazy" alt="Last Warning: heavy guns in a dry, broken city"><b>Ruins</b></li>
+      <li><img src="img/lw-world-refuge.webp" width="600" height="800" loading="lazy" alt="Last Warning: robots walking through a pink forest"><b>Pink woods</b></li>
+      <li><img src="img/lw-world-clouds.webp" width="600" height="800" loading="lazy" alt="Last Warning: a road across a floating purple island"><b>Clouds</b></li>
+    </ul>
+  </div></div>
 
-  <section id="videos">
-    <p class="kicker">Videos</p>
-    <h2>See them in action</h2>
-    <p class="muted">A short video of each game. Tap to play.</p>
-    <div class="clips">
-      <figure class="clip" style="--c: #7fd36a"><video src="video/antfarm.mp4" poster="video/antfarm.jpg" controls playsinline preload="none" aria-label="Ant Farm gameplay video"></video><figcaption>Ant Farm: Sort Puzzle</figcaption></figure>
-      <figure class="clip" style="--c: var(--sky)"><video src="video/lastwarning.mp4" poster="video/lastwarning.jpg" controls playsinline preload="none" aria-label="Last Warning gameplay video"></video><figcaption>Last Warning: Tower Defense</figcaption></figure>
-      <figure class="clip" style="--c: var(--mint)"><video src="video/cozy.mp4" poster="video/cozy.jpg" controls playsinline preload="none" aria-label="Cozy Puzzles gameplay video"></video><figcaption>Cozy Puzzles - 4 Seasons</figcaption></figure>
-      <figure class="clip" style="--c: var(--sun)"><video src="video/aha.mp4" poster="video/aha.jpg" controls playsinline preload="none" aria-label="Aha! Brain Puzzles gameplay video"></video><figcaption>Aha! Brain Puzzles</figcaption></figure>
+  <div class="part" id="videos"><div class="wrap">
+    <h2>Two short films, and one level for you</h2>
+    <div class="reels">
+      <figure class="reel"><div class="pic"><video src="video/lastwarning-later.mp4" poster="video/lastwarning-later.jpg" playsinline preload="none" aria-label="A short film: three people wait to be used as weapons in the game"></video><button class="tap" aria-label="Play: Saving me for later"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.6v16.8c0 1 1.1 1.6 2 1.1l13-8.4c.8-.5.8-1.7 0-2.2L8 2.5c-.9-.5-2 .1-2 1.1z"/></svg></button></div><figcaption><b>Saving me for later</b>What if your boosters had feelings? 35 seconds, best with sound.</figcaption></figure>
+      <figure class="reel"><div class="pic"><video src="video/lastwarning-energy.mp4" poster="video/lastwarning-energy.jpg" playsinline preload="none" aria-label="A short film: the AI takes most of Earth’s energy"></video><button class="tap" aria-label="Play: The other 10%"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.6v16.8c0 1 1.1 1.6 2 1.1l13-8.4c.8-.5.8-1.7 0-2.2L8 2.5c-.9-.5-2 .1-2 1.1z"/></svg></button></div><figcaption><b>The other 10%</b>Our AI wants 90% of Earth’s energy. You get what’s left. 20 seconds.</figcaption></figure>
+      <figure class="reel"><div class="pic" data-demo><img src="img/lw-demo.webp" width="540" height="960" loading="lazy" alt="The level you can play in the browser"><button class="play">Play</button></div><figcaption><b>Your turn</b>Eight quick waves, right here in your browser. Nothing to install.</figcaption></figure>
     </div>
-  </section>
+    <p class="more"><a href="messenger.html">Help</a><a href="messenger-privacy.html">Privacy</a><a href="messenger-terms.html">Terms</a></p>
+  </div></div>
+</section>
 
-  <section id="featured">
-    <p class="kicker">Featured</p>
-    <div class="feature">
-      <div>
-        <h2>Aha! Brain Puzzles</h2>
-        <p class="muted">Every puzzle hides a little twist. Look closely, think differently, and find the “aha!”.</p>
-        <ul>
-          <li>Tap and drag your way through calm trick puzzles</li>
-          <li>Gentle hints when you’re stuck, and the answer if you want it</li>
-          <li>No timer, and the first 15 levels are free</li>
-        </ul>
-        <div class="ctas"><a class="btn" href="https://apps.apple.com/app/id6819853771">Get it on the App Store</a></div>
-      </div>
-      <div class="shots" aria-label="Screenshots">
-        <img src="img/antfarm-1.jpg" alt="Ant Farm: ants sorting fruit" loading="lazy">
-        <img src="img/messenger-1.jpg" alt="Last Warning: the story" loading="lazy">
-        <img src="img/cozy-1.jpg" alt="Cozy Puzzles: a fall jigsaw" loading="lazy">
-        <img src="img/aha-1.jpg" alt="A puzzle in Aha! Brain Puzzles" loading="lazy">
-        <img src="img/aha-2.jpg" alt="Another puzzle" loading="lazy">
-        <img src="img/aha-3.jpg" alt="A solved puzzle" loading="lazy">
-      </div>
+<section class="world ant" id="antfarm">
+  <div class="wrap">
+    <div class="phone"><video src="video/antfarm.mp4" poster="video/antfarm.jpg" muted loop playsinline preload="none" data-loop aria-label="Ant Farm: ants carry fruit through their tunnels"></video></div>
+    <div>
+      <img class="icon" src="img/antfarm-icon.png" width="104" height="104" alt="" loading="lazy">
+      <h2>Ant Farm: Sort Puzzle</h2>
+      <p class="lead">Tap a pile of fruit and a little ant carries it home through the tunnels. Three of a kind, and the chamber pops with sparkles. Plan your taps: the shelf only has five spots.</p>
+      <ul class="points"><li>200 levels in 20 chapters, with a little comic story</li><li>No timer, think as long as you like</li><li>Dress your ants in fun colors</li></ul>
+      <div class="go"><a class="store" href="https://apps.apple.com/app/id6821574414" aria-label="Ant Farm: Sort Puzzle on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.03 2.28-1.27 3.13-2.53.99-1.45 1.39-2.85 1.42-2.92-.03-.01-2.72-1.04-2.72-4.13zM13.79 4.97c.72-.87 1.2-2.07 1.07-3.27-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.46z"/></svg><span><small>Free on the</small>App Store</span></a></div>
+      <p class="more"><a href="antfarm.html">Help</a><a href="antfarm-privacy.html">Privacy</a><a href="antfarm-terms.html">Terms</a></p>
     </div>
-  </section>
+  </div>
+  <div class="cloth"></div>
+  <img class="prop p3" src="img/ant-leaf.webp" alt="" loading="lazy"><img class="prop p2" src="img/ant-lemonade.webp" alt="" loading="lazy"><img class="prop p1" src="img/ant-cookies.webp" alt="" loading="lazy">
+</section>
 
-  <section id="why">
-    <p class="kicker">Why Wozzly</p>
-    <h2>Games that are kind to you</h2>
-    <div class="why">
-      <div><i style="background:rgba(255,201,77,.16)">☕</i><h3>Made for breaks</h3><p>Short levels you can finish with a cup of tea, and puzzles with no timer. Play at your own pace.</p></div>
-      <div><i style="background:rgba(79,209,165,.16)">🎁</i><h3>Fair and simple</h3><p>Videos are always your choice: no banners, no ads forced on you between levels.</p></div>
-      <div><i style="background:rgba(91,157,255,.16)">🔒</i><h3>No sign-up</h3><p>No account, no name, no email. Your progress stays on your phone and in your own iCloud.</p></div>
-      <div><i style="background:rgba(255,107,125,.16)">💌</i><h3>Real people</h3><p>We’re a small independent team, and we read every message. Ideas and kind words welcome too!</p></div>
+<section class="world cozy" id="cozy">
+  <div class="wrap">
+    <div>
+      <img class="icon" src="img/cozy-icon.png" width="104" height="104" alt="" loading="lazy">
+      <h2>Cozy Puzzles: 4 Seasons</h2>
+      <p class="lead">Jigsaws made from real photos: Christmas markets, Paris in spring, summers in Santorini and Kyoto in the fall. Slip a piece into place, hear the soft click, and take your time.</p>
+      <ul class="points"><li>36 to 225 pieces</li><li>A free puzzle every day</li><li>Turn your own photos into puzzles</li></ul>
+      <div class="go"><a class="store" href="https://apps.apple.com/app/id6820407805" aria-label="Cozy Puzzles on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.03 2.28-1.27 3.13-2.53.99-1.45 1.39-2.85 1.42-2.92-.03-.01-2.72-1.04-2.72-4.13zM13.79 4.97c.72-.87 1.2-2.07 1.07-3.27-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.46z"/></svg><span><small>Free on the</small>App Store</span></a></div>
+      <p class="more"><a href="cozy.html">Help</a><a href="cozy-privacy.html">Privacy</a><a href="cozy-terms.html">Terms</a><a href="cozy-credits.html">Photo credits</a></p>
     </div>
-  </section>
+    <div>
+      <svg class="jig" id="jig" viewBox="0 0 400 556" role="group" aria-label="A jigsaw of Venice with one piece missing">
+        <defs><clipPath id="cut"><path d="M200 200L236.0 200.0C245.0 200.0 242.0 195.0 239.0 191.0C230.0 176.0 270.0 176.0 261.0 191.0C258.0 195.0 255.0 200.0 264.0 200.0L300.0 200.0L300.0 236.0C300.0 245.0 305.0 242.0 309.0 239.0C324.0 230.0 324.0 270.0 309.0 261.0C305.0 258.0 300.0 255.0 300.0 264.0L300.0 300.0L264.0 300.0C255.0 300.0 258.0 295.0 261.0 291.0C270.0 276.0 230.0 276.0 239.0 291.0C242.0 295.0 245.0 300.0 236.0 300.0L200.0 300.0L200.0 264.0C200.0 255.0 205.0 258.0 209.0 261.0C224.0 270.0 224.0 230.0 209.0 239.0C205.0 242.0 200.0 245.0 200.0 236.0L200.0 200.0Z"/></clipPath><clipPath id="round"><rect width="400" height="400" rx="14"/></clipPath></defs>
+        <g class="photo"><g clip-path="url(#round)"><image href="img/cozy-rialto.webp" width="400" height="400"/><path class="cuts" d="M0 100L36.0 100.0C45.0 100.0 42.0 105.0 39.0 109.0C30.0 124.0 70.0 124.0 61.0 109.0C58.0 105.0 55.0 100.0 64.0 100.0L100.0 100.0M100 100L136.0 100.0C145.0 100.0 142.0 105.0 139.0 109.0C130.0 124.0 170.0 124.0 161.0 109.0C158.0 105.0 155.0 100.0 164.0 100.0L200.0 100.0M200 100L236.0 100.0C245.0 100.0 242.0 105.0 239.0 109.0C230.0 124.0 270.0 124.0 261.0 109.0C258.0 105.0 255.0 100.0 264.0 100.0L300.0 100.0M300 100L336.0 100.0C345.0 100.0 342.0 95.0 339.0 91.0C330.0 76.0 370.0 76.0 361.0 91.0C358.0 95.0 355.0 100.0 364.0 100.0L400.0 100.0M0 200L36.0 200.0C45.0 200.0 42.0 195.0 39.0 191.0C30.0 176.0 70.0 176.0 61.0 191.0C58.0 195.0 55.0 200.0 64.0 200.0L100.0 200.0M100 200L136.0 200.0C145.0 200.0 142.0 205.0 139.0 209.0C130.0 224.0 170.0 224.0 161.0 209.0C158.0 205.0 155.0 200.0 164.0 200.0L200.0 200.0M200 200L236.0 200.0C245.0 200.0 242.0 195.0 239.0 191.0C230.0 176.0 270.0 176.0 261.0 191.0C258.0 195.0 255.0 200.0 264.0 200.0L300.0 200.0M300 200L336.0 200.0C345.0 200.0 342.0 195.0 339.0 191.0C330.0 176.0 370.0 176.0 361.0 191.0C358.0 195.0 355.0 200.0 364.0 200.0L400.0 200.0M0 300L36.0 300.0C45.0 300.0 42.0 305.0 39.0 309.0C30.0 324.0 70.0 324.0 61.0 309.0C58.0 305.0 55.0 300.0 64.0 300.0L100.0 300.0M100 300L136.0 300.0C145.0 300.0 142.0 305.0 139.0 309.0C130.0 324.0 170.0 324.0 161.0 309.0C158.0 305.0 155.0 300.0 164.0 300.0L200.0 300.0M200 300L236.0 300.0C245.0 300.0 242.0 295.0 239.0 291.0C230.0 276.0 270.0 276.0 261.0 291.0C258.0 295.0 255.0 300.0 264.0 300.0L300.0 300.0M300 300L336.0 300.0C345.0 300.0 342.0 295.0 339.0 291.0C330.0 276.0 370.0 276.0 361.0 291.0C358.0 295.0 355.0 300.0 364.0 300.0L400.0 300.0M100 0L100.0 36.0C100.0 45.0 105.0 42.0 109.0 39.0C124.0 30.0 124.0 70.0 109.0 61.0C105.0 58.0 100.0 55.0 100.0 64.0L100.0 100.0M200 0L200.0 36.0C200.0 45.0 195.0 42.0 191.0 39.0C176.0 30.0 176.0 70.0 191.0 61.0C195.0 58.0 200.0 55.0 200.0 64.0L200.0 100.0M300 0L300.0 36.0C300.0 45.0 295.0 42.0 291.0 39.0C276.0 30.0 276.0 70.0 291.0 61.0C295.0 58.0 300.0 55.0 300.0 64.0L300.0 100.0M100 100L100.0 136.0C100.0 145.0 105.0 142.0 109.0 139.0C124.0 130.0 124.0 170.0 109.0 161.0C105.0 158.0 100.0 155.0 100.0 164.0L100.0 200.0M200 100L200.0 136.0C200.0 145.0 205.0 142.0 209.0 139.0C224.0 130.0 224.0 170.0 209.0 161.0C205.0 158.0 200.0 155.0 200.0 164.0L200.0 200.0M300 100L300.0 136.0C300.0 145.0 305.0 142.0 309.0 139.0C324.0 130.0 324.0 170.0 309.0 161.0C305.0 158.0 300.0 155.0 300.0 164.0L300.0 200.0M100 200L100.0 236.0C100.0 245.0 105.0 242.0 109.0 239.0C124.0 230.0 124.0 270.0 109.0 261.0C105.0 258.0 100.0 255.0 100.0 264.0L100.0 300.0M200 200L200.0 236.0C200.0 245.0 205.0 242.0 209.0 239.0C224.0 230.0 224.0 270.0 209.0 261.0C205.0 258.0 200.0 255.0 200.0 264.0L200.0 300.0M300 200L300.0 236.0C300.0 245.0 305.0 242.0 309.0 239.0C324.0 230.0 324.0 270.0 309.0 261.0C305.0 258.0 300.0 255.0 300.0 264.0L300.0 300.0M100 300L100.0 336.0C100.0 345.0 105.0 342.0 109.0 339.0C124.0 330.0 124.0 370.0 109.0 361.0C105.0 358.0 100.0 355.0 100.0 364.0L100.0 400.0M200 300L200.0 336.0C200.0 345.0 205.0 342.0 209.0 339.0C224.0 330.0 224.0 370.0 209.0 361.0C205.0 358.0 200.0 355.0 200.0 364.0L200.0 400.0M300 300L300.0 336.0C300.0 345.0 295.0 342.0 291.0 339.0C276.0 330.0 276.0 370.0 291.0 361.0C295.0 358.0 300.0 355.0 300.0 364.0L300.0 400.0"/></g></g>
+        <path class="hole" d="M200 200L236.0 200.0C245.0 200.0 242.0 195.0 239.0 191.0C230.0 176.0 270.0 176.0 261.0 191.0C258.0 195.0 255.0 200.0 264.0 200.0L300.0 200.0L300.0 236.0C300.0 245.0 305.0 242.0 309.0 239.0C324.0 230.0 324.0 270.0 309.0 261.0C305.0 258.0 300.0 255.0 300.0 264.0L300.0 300.0L264.0 300.0C255.0 300.0 258.0 295.0 261.0 291.0C270.0 276.0 230.0 276.0 239.0 291.0C242.0 295.0 245.0 300.0 236.0 300.0L200.0 300.0L200.0 264.0C200.0 255.0 205.0 258.0 209.0 261.0C224.0 270.0 224.0 230.0 209.0 239.0C205.0 242.0 200.0 245.0 200.0 236.0L200.0 200.0Z"/>
+        <text class="before" x="226" y="496">One piece left.</text>
+        <text class="after" x="200" y="462" text-anchor="middle">Click. That’s the whole idea.</text>
+        <g class="piece" id="piece" role="button" tabindex="0" aria-label="Put the last piece in"><image href="img/cozy-rialto.webp" width="400" height="400" clip-path="url(#cut)"/><path d="M200 200L236.0 200.0C245.0 200.0 242.0 195.0 239.0 191.0C230.0 176.0 270.0 176.0 261.0 191.0C258.0 195.0 255.0 200.0 264.0 200.0L300.0 200.0L300.0 236.0C300.0 245.0 305.0 242.0 309.0 239.0C324.0 230.0 324.0 270.0 309.0 261.0C305.0 258.0 300.0 255.0 300.0 264.0L300.0 300.0L264.0 300.0C255.0 300.0 258.0 295.0 261.0 291.0C270.0 276.0 230.0 276.0 239.0 291.0C242.0 295.0 245.0 300.0 236.0 300.0L200.0 300.0L200.0 264.0C200.0 255.0 205.0 258.0 209.0 261.0C224.0 270.0 224.0 230.0 209.0 239.0C205.0 242.0 200.0 245.0 200.0 236.0L200.0 200.0Z"/></g>
+      </svg>
+      <p class="credit">Rialto Bridge, Venice. Photo: Damiano Baschiera, Unsplash</p>
+    </div>
+  </div>
+</section>
 
-  <section id="press">
-    <p class="kicker">Press</p>
-    <h2>Press and creators</h2>
-    <div class="two">
-      <div class="panel">
-        <dl class="facts">
-          <dt>Who</dt><dd>Wozzly, an independent game maker</dd>
-          <dt>Where</dt><dd>Pacific Northwest, USA</dd>
-          <dt>Games</dt><dd>Aha! Brain Puzzles (Oct 2026), Cozy Puzzles - 4 Seasons (Oct 2026), Ant Farm: Sort Puzzle (Oct 2026) and Last Warning: Tower Defense (Oct 2026)</dd>
-          <dt>Platforms</dt><dd>iPhone and iPad</dd>
-        </dl>
+<section class="world aha" id="aha">
+  <div class="wrap">
+    <div>
+      <img class="icon" src="img/aha-icon.svg" width="104" height="104" alt="" loading="lazy">
+      <h2>Aha! Brain Puzzles</h2>
+      <p class="lead">Calm trick puzzles that make you smile when you get them. Look closely, think a little differently, and ask Lumi the lightbulb when you’re stuck.</p>
+      <div class="sum" id="sum">
+        <p>Make the sum correct. You can’t add any cards.</p>
+        <div class="cards"><button aria-label="6">6</button><button aria-label="plus">+</button><button aria-label="1">1</button><button aria-label="equals">=</button><button aria-label="10">10</button></div>
+        <p class="say" id="say" aria-live="polite">Try it: tap a card.</p>
       </div>
-      <div class="panel">
-        <h3>Writing about our games or making a video?</h3>
-        <p class="muted">We’re happy to help with promo codes, icons, screenshots and anything else you need.</p>
-        <a class="mail" href="mailto:support@wozzly.com?subject=Press">support@wozzly.com</a>
-        <div class="helps">
-          <a href="img/antfarm-icon-1024.png" download><img src="img/antfarm-icon.png" alt="">Ant Farm icon</a>
-          <a href="img/messenger-icon-1024.png" download><img src="img/messenger-icon.png" alt="">Last Warning icon</a>
-          <a href="img/cozy-icon.png" download><img src="img/cozy-icon.png" alt="">Cozy icon</a>
-          <a href="img/aha-icon.svg" download><img src="img/aha-icon.svg" alt="">Aha icon</a>
-          <a href="img/mochi-1024.png" download><img src="img/mochi.png" alt="">Mochi, our mascot</a>
-        </div>
-      </div>
+      <ul class="points"><li>225 puzzles, and a new daily challenge every day</li><li>No timer and no lives</li><li>Big, clear pictures and a larger text setting</li></ul>
+      <div class="go"><a class="store" href="https://apps.apple.com/app/id6819853771" aria-label="Aha! Brain Puzzles on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.81 1.4-.03 2.28-1.27 3.13-2.53.99-1.45 1.39-2.85 1.42-2.92-.03-.01-2.72-1.04-2.72-4.13zM13.79 4.97c.72-.87 1.2-2.07 1.07-3.27-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.46z"/></svg><span><small>Free on the</small>App Store</span></a></div>
+      <p class="more"><a href="aha.html">Help</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></p>
     </div>
-  </section>
-
-  <section id="contact">
-    <p class="kicker">Contact</p>
-    <h2>Need a hand?</h2>
-    <div class="two">
-      <div class="panel">
-        <p class="muted" style="margin:0">Write to us any time:</p>
-        <a class="mail" href="mailto:support@wozzly.com">support@wozzly.com</a>
-        <p class="muted" style="margin:0">Please tell us the game, your iPhone or iPad model and what happened. We usually answer within a day or two.</p>
-      </div>
-      <div class="panel">
-        <h3>Answers for each game</h3>
-        <p class="muted">Restoring purchases, refunds, lives and more.</p>
-        <div class="helps">
-          <a href="antfarm.html"><img src="img/antfarm-icon.png" alt="">Ant Farm</a>
-          <a href="messenger.html"><img src="img/messenger-icon.png" alt="">Last Warning</a>
-          <a href="cozy.html"><img src="img/cozy-icon.png" alt="">Cozy Puzzles</a>
-          <a href="aha.html"><img src="img/aha-icon.svg" alt="">Aha! Brain Puzzles</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    <div class="pair"><div class="phone"><img src="img/aha-grandma.webp" width="560" height="1216" loading="lazy" alt="Aha!: help Grandma read the newspaper"></div><div class="phone"><img src="img/aha-garden.webp" width="560" height="1216" loading="lazy" alt="Aha!: count the ladybirds’ spots"></div></div>
+  </div>
+</section>
 </main>
 
-<footer><div class="wrap">
+<div class="end">
+  <section class="wrap kind" id="why">
+    <h2>Kind to your time</h2>
+    <div class="list">
+      <div><h3>Ads are your choice</h3><p>No banners and nothing forced between levels. Watch a video only when you want the reward.</p></div>
+      <div><h3>Free to start</h3><p>All four games are free to download and play. Anything you buy is up to you, and nothing renews by itself.</p></div>
+      <div><h3>No forms to fill in</h3><p>We never ask for your name or email. Last Warning signs you in with Apple’s Game Center after the first levels; the others need no account at all.</p></div>
+      <div><h3>Made by people who answer</h3><p>We’re a small independent team in the Pacific Northwest, and we read every message.</p></div>
+    </div>
+  </section>
+  <div class="wrap desk">
+    <section class="panel" id="contact">
+      <h2>Need a hand?</h2>
+      <a class="mail" href="mailto:support@wozzly.com">support@wozzly.com</a>
+      <p>Tell us the game, your iPhone or iPad model and what happened. We usually answer within a day or two.</p>
+      <div class="chips">
+        <a href="messenger.html"><img src="img/messenger-icon.png" alt="">Last Warning help</a>
+        <a href="antfarm.html"><img src="img/antfarm-icon.png" alt="">Ant Farm help</a>
+        <a href="cozy.html"><img src="img/cozy-icon.png" alt="">Cozy Puzzles help</a>
+        <a href="aha.html"><img src="img/aha-icon.svg" alt="">Aha! help</a>
+      </div>
+    </section>
+    <section class="panel" id="press">
+      <h2>Press and creators</h2>
+      <p style="margin-top:12px">Writing about our games or making a video? <a href="mailto:support@wozzly.com?subject=Press">Write to us</a> for promo codes, screenshots and anything else.</p>
+      <dl class="sheet"><dt>Who</dt><dd>Wozzly, an independent game maker</dd><dt>Newest</dt><dd>Last Warning: Tower Defense, October 2026</dd><dt>Also</dt><dd>Ant Farm, Cozy Puzzles and Aha!, October 2026</dd></dl>
+      <div class="chips">
+        <a href="img/messenger-icon-1024.png" download><img src="img/messenger-icon.png" alt="">Logo</a>
+        <a href="img/antfarm-icon-1024.png" download><img src="img/antfarm-icon.png" alt="">Logo</a>
+        <a href="img/cozy-icon-1024.png" download><img src="img/cozy-icon.png" alt="">Logo</a>
+        <a href="img/aha-icon.svg" download><img src="img/aha-icon.svg" alt="">Logo</a>
+        <a href="img/mochi-1024.png" download><img src="img/mochi.png" alt="">Mochi</a>
+      </div>
+    </section>
+  </div>
+</div>
+
+<footer><img class="mochi" src="img/mochi-420.webp" width="420" height="420" alt="Mochi, the Wozzly mascot" loading="lazy"><div class="wrap">
   <span>© 2026 Wozzly</span>
-  <span><a href="privacy.html">Aha privacy</a><a href="cozy-privacy.html">Cozy privacy</a><a href="antfarm-privacy.html">Ant Farm privacy</a><a href="messenger-privacy.html">Last Warning privacy</a></span>
+  <nav aria-label="Privacy policies"><a href="messenger-privacy.html">Last Warning privacy</a><a href="antfarm-privacy.html">Ant Farm privacy</a><a href="cozy-privacy.html">Cozy privacy</a><a href="privacy.html">Aha! privacy</a></nav>
 </div></footer>
 
+<dialog class="demo" id="demo" aria-label="Last Warning: a level to play"><div class="foot"><button>Close</button><a href="https://apps.apple.com/app/id6823263630">Get the full game</a></div></dialog>
+
 <script>
-// the menu pill follows the section you're reading
-const links = [...document.querySelectorAll('.menu a')];
-const seen = new Map();
-const io = new IntersectionObserver(es => {
-  es.forEach(e => seen.set(e.target.id, e.isIntersecting));
-  const on = links.find(a => seen.get(a.hash.slice(1)));
-  if (on) links.forEach(a => a.classList.toggle('on', a === on));
-}, { rootMargin: '-40% 0px -55% 0px' });
-links.forEach(a => { const s = document.querySelector(a.hash); if (s) io.observe(s); });
+const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// the turret: tap an alien and it fires; the one with the white flag it won't
+const stage = $('#stage'), island = $('.island'), hint = $('#hint'), bubble = $('#bubble'), tips = [[.7, .035], [.89, .09]];
+let shots = 0, back;
+const put = (cls, x, y, css = {}) => { const d = document.createElement('i'); d.className = cls; Object.assign(d.style, { left: x + 'px', top: y + 'px' }, css); stage.append(d); setTimeout(() => d.remove(), 1000); return d; };
+const foes = $$('.alien:not(.flag)', stage);
+foes.forEach(a => a.addEventListener('click', () => {
+  if (a.classList.contains('gone') || a.dataset.hit) return; a.dataset.hit = 1;
+  const s = stage.getBoundingClientRect(), i = island.getBoundingClientRect(), r = a.getBoundingClientRect(), t = tips[shots++ % 2];
+  const x0 = i.left - s.left + i.width * t[0], y0 = i.top - s.top + i.height * t[1], x1 = r.left - s.left + r.width / 2, y1 = r.top - s.top + r.height / 2;
+  put('shot', x0, y0 - 3, { width: Math.hypot(x1 - x0, y1 - y0) + 'px', transform: `rotate(${Math.atan2(y1 - y0, x1 - x0)}rad)` });
+  island.classList.add('kick'); setTimeout(() => island.classList.remove('kick'), 90);
+  setTimeout(() => {
+    a.classList.remove('back'); a.classList.add('gone'); delete a.dataset.hit;
+    for (let k = 0; k < 11; k++) { const g = k / 11 * 6.28 + k % 3, d = 46 + k % 4 * 17; const p = put('splat', x1, y1, { background: a.dataset.c }); p.style.setProperty('--x', Math.cos(g) * d + 'px'); p.style.setProperty('--y', Math.sin(g) * d + 'px'); }
+    put('plus', x1, y1).textContent = '+10';
+    if (foes.every(f => f.classList.contains('gone'))) { hint.textContent = 'One is left, and it’s waving a white flag.'; clearTimeout(back); back = setTimeout(again, 14000); }
+    else hint.textContent = 'Nothing reaches the base.';
+  }, calm ? 0 : 130);
+}));
+function again() { clearTimeout(back); foes.forEach((f, k) => setTimeout(() => { f.classList.remove('gone'); f.classList.add('back'); setTimeout(() => f.classList.remove('back'), 950); }, k * 220)); }
+$('.flag', stage).addEventListener('click', () => {
+  bubble.classList.add('on'); hint.textContent = 'What does it want to tell you? The answer is in the game.';
+  clearTimeout(bubble.t); bubble.t = setTimeout(() => { bubble.classList.remove('on'); if (foes.some(f => f.classList.contains('gone'))) again(); }, 4200);
+});
+
+// the last piece of the jigsaw
+const jig = $('#jig'), piece = $('#piece'), fit = () => { jig.classList.add('done'); piece.blur(); piece.removeAttribute('tabindex'); piece.setAttribute('role', 'img'); piece.setAttribute('aria-label', 'The last piece is in'); };
+piece.addEventListener('click', fit); piece.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fit(); } });
+
+// the sum: a six that stands on its head
+const sum = $('#sum'), say = $('#say');
+$$('button', sum).forEach((b, k) => b.addEventListener('click', () => {
+  const on = b.classList.toggle('turned'), alone = $$('.turned', sum).filter(x => !['+', '='].includes(x.textContent));
+  const right = alone.length === 1 && alone[0].textContent === '6'; sum.classList.toggle('solved', right);
+  if (k === 0) b.setAttribute('aria-label', on ? '9' : '6');
+  say.textContent = right ? 'Aha! Nine plus one is ten.' : k === 1 ? 'A plus is still a plus.' : k === 3 ? 'Still equal.' : k === 0 ? 'Back to a six.' : 'Hmm. Not that one.';
+}));
+
+// films: with sound, one at a time; the calm clips play by themselves while you look at them
+const films = $$('.reel video');
+films.forEach(v => {
+  const box = v.parentElement, go = () => { films.forEach(o => o !== v && o.pause()); v.controls = true; v.play(); };
+  $('.tap', box).addEventListener('click', e => { e.stopPropagation(); go(); v.focus(); }); box.addEventListener('click', e => { if (!v.controls) go(); });
+  v.addEventListener('play', () => box.classList.add('playing')); v.addEventListener('ended', () => { box.classList.remove('playing'); v.controls = false; v.load(); });
+});
+const look = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !calm && !navigator.connection?.saveData) e.target.play().catch(() => { e.target.controls = true; }); else e.target.pause(); }), { threshold: .35 });
+$$('video[data-loop]').forEach(v => { if (calm) v.controls = true; look.observe(v); });
+
+// the level in the browser
+const demo = $('#demo');
+$$('[data-demo]').forEach(b => b.addEventListener('click', () => { films.forEach(o => o.pause()); const f = document.createElement('iframe'); f.src = 'play/lw.html'; f.title = 'Last Warning: a level to play'; demo.prepend(f); demo.showModal(); document.documentElement.style.overflow = 'hidden'; }));
+$('button', demo).addEventListener('click', () => demo.close());
+demo.addEventListener('close', () => { $('iframe', demo)?.remove(); document.documentElement.style.overflow = ''; });
+
+// the menu shows which game you're looking at
+const links = $$('.menu a'), seen = new Map();
+const io = new IntersectionObserver(es => { es.forEach(e => seen.set(e.target.id, e.isIntersecting)); const on = links.find(a => seen.get(a.hash.slice(1))); links.forEach(a => a.classList.toggle('on', a === on)); }, { rootMargin: '-45% 0px -50% 0px' });
+links.forEach(a => io.observe($(a.hash)));
 </script>
 </body>
 </html>

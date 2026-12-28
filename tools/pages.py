@@ -17,19 +17,23 @@ HEAD = """<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{name} · Help · Wozzly</title>
 <meta name="description" content="Help and support for {name}: answers to common questions, privacy and how to reach us.">
-<meta name="theme-color" content="#15132b">
+<meta name="theme-color" content="#060922">
 <link rel="icon" href="{icon}">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="top"><div class="wrap">
-  <a class="brand" href="./"><img src="img/mochi.png" alt="Mochi, the Wozzly mascot"><span><b>Wozzly</b><small>Calm &amp; cheerful games</small></span></a>
-  <nav class="menu" aria-label="Sections">
-    <a href="./#games" class="on">Games</a><a href="./#featured">Featured</a><a href="./#why">Why Wozzly</a><a href="./#press">Press</a><a href="./#contact">Contact</a>
+<header class="top"><div class="bar">
+  <a class="brand" href="./"><img src="img/mochi.png" alt=""><span>Wozzly</span></a>
+  <nav class="menu" aria-label="Games and help">
+    <a href="./#messenger" aria-label="Last Warning"><img src="img/messenger-icon.png" alt=""><span>Last Warning</span></a>
+    <a href="./#antfarm" aria-label="Ant Farm"><img src="img/antfarm-icon.png" alt=""><span>Ant Farm</span></a>
+    <a href="./#cozy" aria-label="Cozy Puzzles"><img src="img/cozy-icon.png" alt=""><span>Cozy</span></a>
+    <a href="./#aha" aria-label="Aha! Brain Puzzles"><img src="img/aha-icon.svg" alt=""><span>Aha!</span></a>
+    <a class="help on" href="./#contact"><span>Help</span></a>
   </nav>
 </div></header>
 <main class="wrap page">
-<div class="head"><img src="{icon}" alt=""><div><p class="kicker" style="margin-bottom:6px">Help and support</p><h1 style="font-size:clamp(30px,6vw,44px)">{name}</h1><p class="muted" style="margin:6px 0 0">{tag}</p></div></div>
+<div class="head"><img src="{icon}" alt=""><div><h1>{name}</h1><p>Help and support</p></div></div>
 """
 
 FOOT = """<footer><div class="wrap"><span>© 2026 Wozzly</span><span><a href="./">All games</a><a href="{privacy}">Privacy Policy</a><a href="{terms}">Terms of Use</a></span></div></footer>
@@ -59,10 +63,10 @@ GAMES = [
          privacy="messenger-privacy.html", terms="messenger-terms.html", qa=[
         ("Stuck on a level?", "Build near the bends of the path, where enemies stay in range longest, and upgrade your best buildings with crystals. Boosters (Crystal Rush, Freeze, Overclock, Airstrike) help on the hardest waves."),
         ("Out of lives?", "Lives grow back over time. You can also refill them with coins, or watch an optional video for one."),
-        ("New phone?", "Your coins and progress are kept with your own iCloud account: signed in with the same Apple Account, they come back after a reinstall and on your other devices."),
+        ("New phone?", "Sign in to Game Center with the same account and your coins and progress come back after a reinstall and on your other devices. Your own iCloud account keeps a copy of your progress too."),
         ("A purchase went wrong?", f"Payments are handled by Apple. You can ask for a refund at {REFUND}."),
-    ], privacy_lines=[
-        "Your progress is saved on your device and in your own iCloud account; we never receive it.",
+    ], first="No email, no password, no real name: you sign in with Apple’s Game Center.", privacy_lines=[
+        "Your progress is saved on your device and in your own iCloud account. Once you sign in to Game Center, our server also keeps your coins, items, rankings, friends in the game and a backup of your progress.",
         "Anonymous gameplay statistics (Google Firebase, without the advertising identifier) help us improve the levels.",
     ]),
     dict(file="cozy.html", name="Cozy Puzzles - 4 Seasons", tag="Jigsaws of the world’s loveliest places", icon="img/cozy-icon.png",
@@ -89,12 +93,12 @@ GAMES = [
 
 def page(g):
     out = [HEAD.format(**g)]
-    out.append('<section class="card" style="padding-block:clamp(22px,4vw,36px)">\n<h2>Common questions</h2>\n')
+    out.append('<section class="card">\n<h2>Common questions</h2>\n')
     for q, a in g["qa"]:
         out.append(f"<h3>{q}</h3>\n<p>{a}</p>\n")
     out.append(f'<h3>Anything else</h3>\n<p>Write to <a href="mailto:{EMAIL}">{EMAIL}</a>. Please include your iPhone or iPad model and what happened.</p>\n</section>\n')
-    lines = PRIVACY_COMMON[:1] + g["privacy_lines"] + PRIVACY_COMMON[1:]
-    out.append('<section class="card" style="padding-block:clamp(22px,4vw,36px)">\n<h2>Privacy</h2>\n<ul>\n')
+    lines = [g.get("first", PRIVACY_COMMON[0])] + g["privacy_lines"] + PRIVACY_COMMON[1:]
+    out.append('<section class="card">\n<h2>Privacy</h2>\n<ul>\n')
     out += [f"<li>{l}</li>\n" for l in lines]
     extra = ' · <a href="cozy-credits.html">Photo credits</a>' if g.get("credits") else ""
     out.append(f'</ul>\n<p><a href="{g["privacy"]}">Read the full Privacy Policy</a> · <a href="{g["terms"]}">Terms of Use</a>{extra}</p>\n</section>\n</main>\n')
