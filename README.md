@@ -6,5 +6,6 @@ policies, terms, photo credits and `app-ads.txt` are edited here. The old site (
 listings and AdMob still point at it.
 
 - `lw/config.json` is read by Last Warning itself (the update hint, the weekly board): not part of the web pages, change it only with a release.
-- `play/lw.html` is the level in the browser: `python3 build.py --preview` in tower-defense/store/ad/playable, then copy it here.
+- `play/lw.html` is the level in the browser: `python3 build.py --preview` in tower-defense/store/ad/playable, then copy it here. Its last card is changed here: silo1/silo2
+  give the story away, so this copy says "One of them has a white flag. / Do you fire?" (three languages).
 - When a new version of Last Warning is live, check the numbers in `index.html` (levels, chapters).

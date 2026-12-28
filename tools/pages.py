@@ -23,11 +23,11 @@ HEAD = """<!doctype html>
 </head>
 <body>
 <header class="top"><div class="bar">
-  <a class="brand" href="./"><img src="img/mochi.png" alt=""><span>Wozzly</span></a>
+  <a class="brand" href="./" aria-label="Wozzly"><img src="img/nav-mochi.webp" alt=""><span>Wozzly</span></a>
   <nav class="menu" aria-label="Games and help">
-    <a href="./#messenger" aria-label="Last Warning"><img src="img/messenger-icon.png" alt=""><span>Last Warning</span></a>
-    <a href="./#antfarm" aria-label="Ant Farm"><img src="img/antfarm-icon.png" alt=""><span>Ant Farm</span></a>
-    <a href="./#cozy" aria-label="Cozy Puzzles"><img src="img/cozy-icon.png" alt=""><span>Cozy</span></a>
+    <a href="./#messenger" aria-label="Last Warning"><img src="img/nav-messenger.webp" alt=""><span>Last Warning</span></a>
+    <a href="./#antfarm" aria-label="Ant Farm"><img src="img/nav-antfarm.webp" alt=""><span>Ant Farm</span></a>
+    <a href="./#cozy" aria-label="Cozy Puzzles"><img src="img/nav-cozy.webp" alt=""><span>Cozy</span></a>
     <a href="./#aha" aria-label="Aha! Brain Puzzles"><img src="img/aha-icon.svg" alt=""><span>Aha!</span></a>
     <a class="help on" href="./#contact"><span>Help</span></a>
   </nav>
@@ -43,7 +43,7 @@ FOOT = """<footer><div class="wrap"><span>© 2026 Wozzly</span><span><a href="./
 
 PRIVACY_COMMON = [
     "No account, no name, no email: the game never asks who you are.",
-    "Videos are optional. Ads are personalised only if you allow tracking in Apple’s question; you can change it in iOS Settings at any time.",
+    "Videos are optional. Ads are personalized only if you allow tracking in Apple’s question; you can change it in iOS Settings at any time.",
     "Meta’s SDK tells Meta when the game is installed and opened, and about purchases, so we can measure our ads on Facebook and Instagram.",
     "Payments are handled by Apple. We never see your card or Apple Account, and we don’t sell personal information.",
 ]
@@ -63,6 +63,7 @@ GAMES = [
          privacy="messenger-privacy.html", terms="messenger-terms.html", qa=[
         ("Stuck on a level?", "Build near the bends of the path, where enemies stay in range longest, and upgrade your best buildings with crystals. Boosters (Crystal Rush, Freeze, Overclock, Airstrike) help on the hardest waves."),
         ("Out of lives?", "Lives grow back over time. You can also refill them with coins, or watch an optional video for one."),
+        ("Asked to sign in?", "Levels 1 to 4 are open to everyone. After that the game needs Game Center: sign in under Settings &gt; Game Center on your iPhone or iPad, go back to the game and tap Retry. You can then play offline for up to 7 days after each check; Research needs the internet."),
         ("New phone?", "Sign in to Game Center with the same account and your coins and progress come back after a reinstall and on your other devices. Your own iCloud account keeps a copy of your progress too."),
         ("A purchase went wrong?", f"Payments are handled by Apple. You can ask for a refund at {REFUND}."),
     ], first="No email, no password, no real name: you sign in with Apple’s Game Center.", privacy_lines=[
@@ -71,7 +72,7 @@ GAMES = [
     ]),
     dict(file="cozy.html", name="Cozy Puzzles - 4 Seasons", tag="Jigsaws of the world’s loveliest places", icon="img/cozy-icon.png",
          privacy="cozy-privacy.html", terms="cozy-terms.html", qa=[
-        ("Can’t find where a piece goes?", "Hold the eye to see the whole picture, or turn on the faint picture on the board. The edge and colour filters keep the piece tray tidy, and a wrong piece stays loose so you always know what fits."),
+        ("Can’t find where a piece goes?", "Hold the eye to see the whole picture, or turn on the faint picture on the board. The edge and color filters keep the piece tray tidy, and a wrong piece stays loose so you always know what fits."),
         ("How do I open more puzzles?", "The first puzzle of every season is free; solve one to open the next. You can also open a whole season at once in the shop. There are no subscriptions."),
         ("Bought something on another phone?", "Sign in with the same Apple Account and tap <b>Restore purchases</b> in the shop. Seasons you opened come back; hints you used up don’t."),
         ("A purchase went wrong?", f"Payments are handled by Apple. You can ask for a refund at {REFUND}."),
